@@ -6,6 +6,7 @@ Here are some recommendations for making performant, lightweight plugins.
 * Avoid PlayerMoveEvent at all costs – it fires way too often
 * Prefer a repeating task per player than a repeating task which iterates through all online players.
 * No auto-updaters, metrics, or similar. They're just annoying.
+* Skript is good for front-end and fast deployment. But using it for backend is discouraged.
 
 ### Concurrency Tips
 
