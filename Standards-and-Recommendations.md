@@ -24,7 +24,7 @@ Here are some recommendations for making performant, lightweight plugins.
 * ProtocolLib's PacketAdapter also has an async option. Use it.
 * When working with flatfiles, the default ForkJoinPool from CompletableFuture is fine.
 * When you need MySQL, HikariCP is very effective. Ideally, use a fixed connection pool and a fixed thread pool of the same size. Surprisingly, a smaller connection pool is often better!
-* Comments describing solutions you implemented to race conditions
+* Since concurrency can be tricky, all the more comments are encouraged
 
 # Style Guide
 
