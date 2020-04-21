@@ -1,6 +1,14 @@
-## Recommendations
+# Recommendations
 
 Here are some recommendations for making performant, lightweight plugins.
+
+### Better Coding
+
+* Seize the day with lombok. It will speed up your coding by a large margin!
+* Package privacy is absolutely fine. A lot of projects use too many packages. Often having 10 classes in the same package is more maintainable.
+* Comments if you're programming something complicated.
+
+### Performance
 
 * Asynchronous IO / networking – the less the main thread has to do, the better. See Concurrency Tips.
 * Avoid PlayerMoveEvent at all costs – it fires way too often
@@ -16,8 +24,9 @@ Here are some recommendations for making performant, lightweight plugins.
 * ProtocolLib's PacketAdapter also has an async option. Use it.
 * When working with flatfiles, the default ForkJoinPool from CompletableFuture is fine.
 * When you need MySQL, HikariCP is very effective. Ideally, use a fixed connection pool and a fixed thread pool of the same size. Surprisingly, a smaller connection pool is often better!
+* Comments describing solutions you implemented to race conditions
 
-## Style Guide
+# Style Guide
 
 There is no official style guide. The objective is faster, better coding – not a rigourous code of rules you have to abide by.
 
