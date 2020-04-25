@@ -1,5 +1,3 @@
-# Recommendations
-
 Here are some recommendations for making performant, lightweight plugins.
 
 ### Better Coding
@@ -11,6 +9,7 @@ Here are some recommendations for making performant, lightweight plugins.
 ### Performance
 
 * Asynchronous IO / networking – the less the main thread has to do, the better. See Concurrency Tips.
+  * Sync IO is OK at startup. Preferably load data files async to speed up server start. Loading config files sync is fine.
 * Avoid PlayerMoveEvent at all costs – it fires way too often
 * Prefer a repeating task per player than a repeating task which iterates through all online players.
 * No auto-updaters, metrics, or similar. They're just annoying.
@@ -26,7 +25,7 @@ Here are some recommendations for making performant, lightweight plugins.
 * When you need MySQL, HikariCP is very effective. Ideally, use a fixed connection pool and a fixed thread pool of the same size. Surprisingly, a smaller connection pool is often better!
 * Since concurrency can be tricky, all the more comments are encouraged
 
-# Style Guide
+## Style Guide
 
 There is no official style guide. The objective is faster, better coding – not a rigourous code of rules you have to abide by.
 
