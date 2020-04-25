@@ -9,7 +9,7 @@ Here are some recommendations for making performant, lightweight plugins.
 ### Performance
 
 * Asynchronous IO / networking – the less the main thread has to do, the better. See Concurrency Tips.
-  * Sync IO is OK at startup, although with data files (non-config files), preferably them async to speed up server start.
+  * Sync IO is OK at startup, although with data files (non-config files), preferably load them async to hasten startup.
 * Avoid PlayerMoveEvent at all costs – it fires way too often
 * Prefer a repeating task per player than a repeating task which iterates through all online players.
 * No auto-updaters, metrics, or similar. They're just annoying.
