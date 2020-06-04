@@ -2,9 +2,8 @@ Here are some recommendations for making performant, lightweight plugins.
 
 ### Better Coding
 
-* Seize the day with lombok. It will speed up your coding by a large margin!
-* Package privacy is absolutely fine. A lot of projects use too many packages. Often having 10 classes in the same package is more maintainable.
-* Comments if you're programming something complicated.
+* Package privacy is absolutely fine. Use it to your advantage.
+* Use comments if you're programming something complicated.
 
 ### Performance
 
